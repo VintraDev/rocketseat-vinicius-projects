@@ -1,64 +1,18 @@
-// Visualizar o conteúdo do document.
+// Input
 {
-  console.log("-=-=-=-=-=-=-=-=-=-=-=-=-=-=-");
-  console.log("Acessar elementos");
-  console.log("-=-=-=-=-=-=-=-=-=-=-=-=-=-=-");
+  const input = document.querySelector("#name");
 
-  console.log(document);
+  // Adicione a classe.
+  input.classList.add("input-error");
 
-  // Obter o title da página
-  console.log(document.title);
+  // Remove a classe
+  input.classList.remove("input-error");
 
-  // Acessar o elemento pelo id
-  const guest = document.getElementById("guest-2");
-  console.log(guest);
+  // Ativa e desativa a classe
+  input.classList.toggle("input-error");
 
-  // Acessa as propriedades do objeto.
-  console.dir(guest);
+  const button = document.querySelector("button");
 
-  // Acessar elemento pela class
-  const guestByClass = document.getElementsByClassName("guest");
-  console.log(guestByClass);
-
-  // Exibir o primeiro elemento da lista
-  console.log(guestByClass.item(0));
-  console.log(guestByClass[1]);
-
-  // Selecionar lista elementos pela tag
-  const guestsByTag = document.getElementsByTagName("li");
-  console.log(guestsByTag);
-}
-
-// Query Selector seleciona os elementos por meio de . #, ou dos próprios elementos do HTML
-
-{
-  console.log("-=-=-=-=-=-=-=-=-=-=-=-=-=-=-");
-  console.log("Query Selector");
-  console.log("-=-=-=-=-=-=-=-=-=-=-=-=-=-=-");
-
-  // Seleção pelo id
-  const guest = document.querySelector("#guest-1");
-  console.log(guest);
-
-  // Seleção pela class
-  const guest2 = document.querySelector(".guest");
-
-  const guests = document.querySelectorAll(".guest");
-}
-
-{
-  console.log("-=-=-=-=-=-=-=-=-=-=-=-=-=-=-");
-  console.log("Manipulando o HTML");
-  console.log("-=-=-=-=-=-=-=-=-=-=-=-=-=-=-");
-
-  // Seleção pelo id
-  const guest = document.querySelector("#guest-1 span");
-
-  // Retorna o conteúdo como texto.
-  // console.log(guest.textContent);
-
-  // Insere o texto Maria dentro do span de #guest-1
-  // guest.textContent = "Maria"; // Retorna o conteúdo visível e oculto
-  console.log(guest.innerText); // Retorna somente o conteúdo visível
-  console.log(guest.innerHTML); // Retorna o HTML como texto do elemento1
+  // Muda a cor utilizando propriedades css do elemento
+  button.style.backgroundColor = "red";
 }
