@@ -1,36 +1,64 @@
 // Visualizar o conteúdo do document.
-// console.log(document)
+{
+  console.log("-=-=-=-=-=-=-=-=-=-=-=-=-=-=-");
+  console.log("Acessar elementos");
+  console.log("-=-=-=-=-=-=-=-=-=-=-=-=-=-=-");
 
-// Obter o title da página
-// console.log(document.title);
+  console.log(document);
 
-// Acessar o elemento pelo id
-// const guest = document.getElementById('guest-2');
-// console.log(guest);
+  // Obter o title da página
+  console.log(document.title);
 
-// Acessa as propriedades do objeto.
-// console.dir(guest);
+  // Acessar o elemento pelo id
+  const guest = document.getElementById("guest-2");
+  console.log(guest);
 
-// Acessar elemento pela class
-// const guestByClass = document.getElementsByClassName('guest');
-// console.log(guestByClass);
+  // Acessa as propriedades do objeto.
+  console.dir(guest);
 
-// Exibir o primeiro elemento da lista
-// console.log(guestByClass.item(0));
-// console.log(guestByClass[1]);
+  // Acessar elemento pela class
+  const guestByClass = document.getElementsByClassName("guest");
+  console.log(guestByClass);
 
-// Selecionar lista elementos pela tag
-// const guestsByTag = document.getElementsByTagName('li');
-// console.log(guestsByTag);
+  // Exibir o primeiro elemento da lista
+  console.log(guestByClass.item(0));
+  console.log(guestByClass[1]);
+
+  // Selecionar lista elementos pela tag
+  const guestsByTag = document.getElementsByTagName("li");
+  console.log(guestsByTag);
+}
 
 // Query Selector seleciona os elementos por meio de . #, ou dos próprios elementos do HTML
 
-// Seleção pelo id
-const guest = document.querySelector("#guest-1");
-console.log(guest);
+{
+  console.log("-=-=-=-=-=-=-=-=-=-=-=-=-=-=-");
+  console.log("Query Selector");
+  console.log("-=-=-=-=-=-=-=-=-=-=-=-=-=-=-");
 
-// Seleção pela class
-const guest2 = document.querySelector(".guest");
+  // Seleção pelo id
+  const guest = document.querySelector("#guest-1");
+  console.log(guest);
 
-const guests = document.querySelectorAll(".guest");
-console.log(guests)
+  // Seleção pela class
+  const guest2 = document.querySelector(".guest");
+
+  const guests = document.querySelectorAll(".guest");
+}
+
+{
+  console.log("-=-=-=-=-=-=-=-=-=-=-=-=-=-=-");
+  console.log("Manipulando o HTML");
+  console.log("-=-=-=-=-=-=-=-=-=-=-=-=-=-=-");
+
+  // Seleção pelo id
+  const guest = document.querySelector("#guest-1 span");
+
+  // Retorna o conteúdo como texto.
+  // console.log(guest.textContent);
+
+  // Insere o texto Maria dentro do span de #guest-1
+  // guest.textContent = "Maria"; // Retorna o conteúdo visível e oculto
+  console.log(guest.innerText); // Retorna somente o conteúdo visível
+  console.log(guest.innerHTML); // Retorna o HTML como texto do elemento1
+}
