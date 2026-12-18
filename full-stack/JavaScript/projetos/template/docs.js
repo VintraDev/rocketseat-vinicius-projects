@@ -62,3 +62,22 @@
   console.log(guest.innerText); // Retorna somente o conteúdo visível
   console.log(guest.innerHTML); // Retorna o HTML como texto do elemento1
 }
+
+// Input
+{
+  const input = document.querySelector("#name");
+
+  // Adicione a classe.
+  input.classList.add("input-error");
+
+  // Remove a classe
+  input.classList.remove("input-error");
+
+  // Ativa e desativa a classe
+  input.classList.toggle("input-error");
+
+  const button = document.querySelector("button");
+
+  // Muda a cor utilizando propriedades css do elemento
+  button.style.backgroundColor = "red";
+}
