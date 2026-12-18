@@ -81,3 +81,19 @@
   // Muda a cor utilizando propriedades css do elemento
   button.style.backgroundColor = "red";
 }
+
+// Adicionando elementos
+{
+  const guests = document.querySelector("ul");
+  
+  const newGuest = document.createElement("li");
+  newGuest.classList.add("guest")
+  const guestName = document.createElement("span");
+
+  guestName.textContent = "Diego";
+
+  newGuest.append(guestName); // Adiciona após o último filho
+  newGuest.prepend(guestName); // Adiciona antes
+
+  guests.append(newGuest)
+}

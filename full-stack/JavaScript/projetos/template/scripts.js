@@ -1,11 +1,10 @@
-// Adicionando elementos
+// Manipulando atributos
 {
-  const guests = document.querySelector("ul");
-  
-  const newGuest = document.createElement("li");
-  const guestName = document.createElement("span");
+  const input = document.querySelector("input");
 
-  guestName.textContent = "Diego";
+  // ADICIONAR OU ATUALIZAR UM ATRIBUTO
+  // input.setAttribute("type", "file");
 
-  newGuest.append(guestName); // Adiciona após o último filho
+  // REMOVER ATRIBUTOS
+  // input.removeAttribute("id");
 }
