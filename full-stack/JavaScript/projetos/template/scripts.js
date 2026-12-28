@@ -1,27 +1,24 @@
-// Eventos de formulário
+// Eventos em input
 
 {
-  const form = document.querySelector("form");
+  const input = document.querySelector("input");
 
-  form.onsubmit = (event) => {
-    event.preventDefault();
+  // keydown - Quando uma tecla é pressionada (captura tudo, incluindo, CTRL, SHIFT, etc.)
 
-    console.log("Você fez submit no formulário! #1");
-  };
+  // input.addEventListener("keydown", (event) => {
+  //   console.log(event.key)
+  // })
 
-  form.onsubmit = (event) => {
-    event.preventDefault();
-
-    console.log("Você fez submit no formulário! #2");
-  };
-
-  form.addEventListener("submit", (event) => {
-    event.preventDefault();
-    console.log("Você fez submit no formulário! #3");
+  // keypress - Quando uma tecla do tipo caractere é pressionada
+  input.addEventListener("keypress", (event) => {
+    console.log(event.key);
   });
 
-  form.addEventListener("submit", (event) => {
-    event.preventDefault();
-    console.log("Você fez submit no formulário! #4");
-  });
+  input.onchange = (event) => {
+    inputChange();
+  };
+
+  function inputChange() {
+    console.log("O input mudou!");
+  }
 }
