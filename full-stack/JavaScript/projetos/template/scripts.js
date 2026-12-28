@@ -1,24 +1,30 @@
-// Eventos em input
+// Expressões regex
 
 {
   const input = document.querySelector("input");
+  const regex = /\D+/g; // Identifica caractéres, em sequência, globalmente
 
-  // keydown - Quando uma tecla é pressionada (captura tudo, incluindo, CTRL, SHIFT, etc.)
+  // input.addEventListener("input", () => {
+  // const value = input.value;
 
-  // input.addEventListener("keydown", (event) => {
-  //   console.log(event.key)
-  // })
+  // Retorna o padrão encontrado na string.
+  // console.log(value.match(regex));
 
-  // keypress - Quando uma tecla do tipo caractere é pressionada
-  input.addEventListener("keypress", (event) => {
-    console.log(event.key);
+  // Testa se mantem o padrão
+  // const isValid = regex.test(value);
+  // console.log(isValid);
+  // });
+
+  const form = document.querySelector("form");
+
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const value = input.value;
+
+    if (regex.test(value)) {
+      console.log(value);
+    } else {
+      alert("Padrão não encontrado");
+    }
   });
-
-  input.onchange = (event) => {
-    inputChange();
-  };
-
-  function inputChange() {
-    console.log("O input mudou!");
-  }
 }
