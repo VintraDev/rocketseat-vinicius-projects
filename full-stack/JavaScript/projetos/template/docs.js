@@ -85,9 +85,9 @@
 // Adicionando elementos
 {
   const guests = document.querySelector("ul");
-  
+
   const newGuest = document.createElement("li");
-  newGuest.classList.add("guest")
+  newGuest.classList.add("guest");
   const guestName = document.createElement("span");
 
   guestName.textContent = "Diego";
@@ -95,7 +95,7 @@
   newGuest.append(guestName); // Adiciona após o último filho
   newGuest.prepend(guestName); // Adiciona antes
 
-  guests.append(newGuest)
+  guests.append(newGuest);
 }
 
 // Manipulando atributos
@@ -118,14 +118,37 @@
   addEventListener("click", (event) => {
     event.preventDefault();
 
-
     // Retorna todas as informações do evento
     console.log(event);
 
     // Retorna o elemento clicado
-    console.log(event.target)
+    console.log(event.target);
 
     // Retorna o textContent do elemento clicado
-    console.log(event.target.textContent)
+    console.log(event.target.textContent);
+  });
+}
+
+// Eventos de um elemento específico
+
+{
+  const ul = document.querySelector("ul");
+
+  ul.addEventListener("scroll", () => {
+    if (ul.scrollTop > 300) {
+      // console.log("FIM DA LISTA");
+
+      ul.scrollTo({
+        top: 0,
+        behavior: "smooth",
+      });
+    }
+  });
+
+  const button = document.querySelector("button");
+
+  button.addEventListener("click", (event) => {
+    event.preventDefault();
+    console.log("CLICOU!");
   });
 }
