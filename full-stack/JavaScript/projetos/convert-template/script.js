@@ -7,6 +7,7 @@ const GBP = 7.25;
 const form = document.querySelector("form");
 const amount = document.querySelector("#amount");
 const currency = document.querySelector("#currency");
+const footer = document.querySelector("main footer");
 
 // Manipulating the input amount to recieve just numbers
 amount.addEventListener("input", () => {
@@ -32,4 +33,15 @@ form.onsubmit = (event) => {
 };
 
 // Function to convert
-function convertCurrency(amount, price, symbol) {}
+function convertCurrency(amount, price, symbol) {
+  try {
+    // Apply the class thats show footer
+    footer.classList.add("show-result");
+  } catch (error) {
+    console.log(error);
+
+    // Remove the class thats hide footer
+    footer.classList.remove("show-result");
+    alert("Não foi possível converter. Tente novamente mais tarde.");
+  }
+}
