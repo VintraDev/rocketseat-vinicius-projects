@@ -1,4 +1,4 @@
-// Cotation of coins today
+// Cotation of currencies today
 const USD = 5.7;
 const EUR = 6.02;
 const GBP = 7.25;
@@ -9,6 +9,7 @@ const amount = document.querySelector("#amount");
 const currency = document.querySelector("#currency");
 const footer = document.querySelector("main footer");
 const description = document.querySelector("#description");
+const result = document.querySelector("#result");
 
 // Manipulating the input amount to recieve just numbers
 amount.addEventListener("input", () => {
@@ -36,7 +37,13 @@ form.onsubmit = (event) => {
 // Function to convert
 function convertCurrency(amount, price, symbol) {
   try {
-    description.textContent = `${symbol} 1 = ${price}`;
+    // Show the value of the current selected currency.
+    description.textContent = `${symbol} 1 = ${formatCurrencyBRL(price)}`;
+    let total = amount * price;
+    total = formatCurrencyBRL(total).replace("R$", "");
+
+    // Shows total result
+    result.textContent = `${total} Reais`;
 
     // Apply the class thats show footer
     footer.classList.add("show-result");
@@ -47,4 +54,12 @@ function convertCurrency(amount, price, symbol) {
     footer.classList.remove("show-result");
     alert("Não foi possível converter. Tente novamente mais tarde.");
   }
+}
+
+// format currency to Real
+function formatCurrencyBRL(value) {
+  return Number(value).toLocaleString("pt-BR", {
+    style: "currency",
+    currency: "BRL",
+  });
 }
