@@ -13,7 +13,37 @@
     <title>QuickList</title>
     <link rel="stylesheet" href="styles/style.css" />
   </head>
-  <body>
-    <img src="images/logo.svg" alt="Logo QuickList">
+  <body class="grid items-center">
+    <header>
+      <img src="images/logo.svg" alt="Logo QuickList" />
+    </header>
+
+    <main>
+      <div>
+        <a href=""><- Voltar</a>
+        <h1>Compras da semana</h1>
+
+        <div>
+          <input type="text" name="input-item" id="input-item">
+          <button type="button">Adicionar item</button>
+        </div>
+
+        <ul>
+          <li>
+            <input type="checkbox" name="" id="">
+            Pão de forma
+            <button type="button"><img src="images/icons/trash.svg" alt="trash icon"></button>
+          </li>
+        </ul>
+
+        <div>
+          <img src="images/icons/warning.svg" alt="Warning Circle icon">
+          O item foi removido da lista
+          <img src="images/icons/delete.svg" alt="Delete icon">
+        </div>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
   </body>
 </html>

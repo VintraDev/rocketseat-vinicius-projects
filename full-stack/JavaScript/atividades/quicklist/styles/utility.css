@@ -1,0 +1,7 @@
+.grid {
+    display: grid;
+}
+
+.items-center {
+    place-items: center;
+}

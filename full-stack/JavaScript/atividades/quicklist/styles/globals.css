@@ -30,6 +30,9 @@ body {
   overflow-x: hidden;
   box-sizing: border-box;
   font-family: var(--ff-base);
+
+  margin: 0;
+  padding: 0;
 }
 
 h1 {
