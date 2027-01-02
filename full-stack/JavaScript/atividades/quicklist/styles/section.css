@@ -3,9 +3,8 @@ header {
 }
 
 main {
-  margin-top: 6rem;
-
-  min-width: 627px;
+  width: 100%;
+  max-width: 627px;
 
   & h1 {
     margin-top: 1rem;

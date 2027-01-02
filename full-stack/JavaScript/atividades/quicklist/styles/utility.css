@@ -13,3 +13,7 @@
 .items-center {
     place-items: center;
 }
+
+.none {
+    display: none;
+}

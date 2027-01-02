@@ -37,15 +37,27 @@
 
           <li>
             <input type="checkbox" name="check" id="check">
-            Pão de forma
+            Café preto
+            <button id="delete-item" type="button"><img src="images/icons/trash.svg" alt="trash icon"></button>
+          </li>
+
+          <li>
+            <input type="checkbox" name="check" id="check">
+            Suco de laranja
+            <button type="button"><img src="images/icons/trash.svg" alt="trash icon"></button>
+          </li>
+
+          <li>
+            <input type="checkbox" name="check" id="check">
+            Bolacha
             <button type="button"><img src="images/icons/trash.svg" alt="trash icon"></button>
           </li>
         </ul>
 
-        <div id="warning" class="flex items-center">
+        <div id="warning" class="flex items-center none">
           <img src="images/icons/warning.svg" alt="Warning Circle icon">
           O item foi removido da lista
-          <button class="flex items-center"><img src="images/icons/delete.svg" alt="Delete icon"></button>
+          <button id="exit-warning" class="flex items-center"><img src="images/icons/delete.svg" alt="Delete icon"></button>
         </div>
       </div>
     </main>
