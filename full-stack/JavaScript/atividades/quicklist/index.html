@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QuickList</title>
+    <link rel="stylesheet" href="styles/style.css" />
+  </head>
+  <body class="grid items-center">
+    <header>
+      <img src="images/logo.svg" alt="Logo QuickList" />
+    </header>
+
+    <main>
+      <div>
+        <a href="#"><- Voltar</a>
+        <h1>Compras da semana</h1>
+
+        <div id="add-item">
+          <input type="text" name="input-item" id="input-item" placeholder="Adicione um novo item">
+          <button type="button">Adicionar item</button>
+        </div>
+
+        <ul class="flex flex-col">
+          <li>
+            <input type="checkbox" name="" id="">
+            Pão de forma
+            <button type="button"><img src="images/icons/trash.svg" alt="trash icon"></button>
+          </li>
+
+          <li>
+            <input type="checkbox" name="check" id="check">
+            Café preto
+            <button id="delete-item" type="button"><img src="images/icons/trash.svg" alt="trash icon"></button>
+          </li>
+
+          <li>
+            <input type="checkbox" name="check" id="check">
+            Suco de laranja
+            <button type="button"><img src="images/icons/trash.svg" alt="trash icon"></button>
+          </li>
+
+          <li>
+            <input type="checkbox" name="check" id="check">
+            Bolacha
+            <button type="button"><img src="images/icons/trash.svg" alt="trash icon"></button>
+          </li>
+        </ul>
+
+        <div id="warning" class="flex items-center none">
+          <img src="images/icons/warning.svg" alt="Warning Circle icon">
+          O item foi removido da lista
+          <button id="exit-warning" class="flex items-center"><img src="images/icons/delete.svg" alt="Delete icon"></button>
+        </div>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
