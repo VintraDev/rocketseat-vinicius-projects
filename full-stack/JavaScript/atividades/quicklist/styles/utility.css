@@ -2,6 +2,14 @@
     display: grid;
 }
 
+.flex {
+    display: flex;
+}
+
+.flex-col {
+    flex-direction: column;
+}
+
 .items-center {
     place-items: center;
 }

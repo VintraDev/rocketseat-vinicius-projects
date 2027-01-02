@@ -17,11 +17,13 @@
   --border-primary: #d1d5db;
   --border-hover: #b9c2d0;
 
+  --white: #ffffff;
+
   /* Font */
   --ff-base: "Inter", sans-serif;
-  --title: bold 24px/32px bold var(--ff-base);
+  --title: bold 24px/32px var(--ff-base);
   --label: semibold 16px/20px var(--ff-base);
-  --paragraph: medium 14px/16px var(--ff-base);
+  --paragraph: medium 16px/20px var(--ff-base);
   --link: medium 14px/16px var(--ff-base);
 }
 
@@ -33,8 +35,16 @@ body {
 
   margin: 0;
   padding: 0;
+  background-color: var(--background-primary);
 }
 
 h1 {
   font: var(--title);
+}
+
+a {
+  font: var(--link);
+  text-decoration: none;
+
+  color: var(--color-brand);
 }

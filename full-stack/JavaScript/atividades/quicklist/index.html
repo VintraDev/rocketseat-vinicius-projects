@@ -20,26 +20,32 @@
 
     <main>
       <div>
-        <a href=""><- Voltar</a>
+        <a href="#"><- Voltar</a>
         <h1>Compras da semana</h1>
 
-        <div>
-          <input type="text" name="input-item" id="input-item">
+        <div id="add-item">
+          <input type="text" name="input-item" id="input-item" placeholder="Adicione um novo item">
           <button type="button">Adicionar item</button>
         </div>
 
-        <ul>
+        <ul class="flex flex-col">
           <li>
             <input type="checkbox" name="" id="">
             Pão de forma
             <button type="button"><img src="images/icons/trash.svg" alt="trash icon"></button>
           </li>
+
+          <li>
+            <input type="checkbox" name="check" id="check">
+            Pão de forma
+            <button type="button"><img src="images/icons/trash.svg" alt="trash icon"></button>
+          </li>
         </ul>
 
-        <div>
+        <div id="warning" class="flex items-center">
           <img src="images/icons/warning.svg" alt="Warning Circle icon">
           O item foi removido da lista
-          <img src="images/icons/delete.svg" alt="Delete icon">
+          <button class="flex items-center"><img src="images/icons/delete.svg" alt="Delete icon"></button>
         </div>
       </div>
     </main>
